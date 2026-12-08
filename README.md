@@ -20,7 +20,8 @@ mastering songs and vocals: ready-made chains bring a recording to the loudness 
 ## Download
 
 **[Download the latest version](https://github.com/nyfiction/wuv-releases/releases/latest)** and pick the zip for your system under
-"Assets" (for example `Wuv-<version>-macOS-AppleSilicon.zip`). Each zip holds the installer and a READ ME FIRST.
+"Assets" (for example `Wuv-<version>-macOS-AppleSilicon.zip`). Each zip holds the installer, a READ ME FIRST and an
+illustrated Getting Started guide (PDF).
 
 ## Installing on a Mac the first time ("Open Anyway")
 
