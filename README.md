@@ -32,19 +32,5 @@ microphone: allow it (System Settings > Privacy & Security > Microphone changes 
 ## Windows
 
 <!-- BEGIN windows -->
-**Requirements**: Windows 11, or Windows 10 version 1809 or later, on a 64-bit PC: Intel / AMD (x64) or Arm
-(Snapdragon and other Windows-on-Arm PCs) - one installer for both. Download `Wuv-<version>-Windows.zip`; it holds
-the installer, a README.TXT and an illustrated User Guide (PDF).
-
-**Installing the first time ("More info > Run anyway")**: the installer isn't signed with a paid code-signing
-certificate, so Windows SmartScreen stops it the first time:
-
-1. Unzip the download (right-click > **Extract All...**) and double-click `Wuv <version> Setup.exe`.
-2. Windows says **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
-3. Choose **Install for me only (recommended)** (no administrator password) or **Install for all users**.
-4. Follow the installer, then start Wuv from the Start menu.
-
-On Windows, Wuv hosts VST3 plug-ins (instead of Audio Units) and records from the input you choose in File > Audio
-Settings - "Windows default" follows Windows' Sound settings (there is no Auto Detect). If recording stays silent,
-turn on Settings > Privacy & security > Microphone > *Let desktop apps access your microphone*.
+Wuv for Windows has been discontinued; only the macOS version is available.
 <!-- END windows -->
