@@ -41,3 +41,11 @@ installer covers both kinds of PC.
 The installer isn't signed with a paid certificate, so Windows SmartScreen may stop it the first time: click
 **More info**, then **Run anyway**. The first time you record, allow microphone access if Windows asks
 (Settings > Privacy & security > Microphone changes it later).
+
+## Licence and trademarks
+
+Wuv is free and open source, under the MIT licence: see [LICENSE](LICENSE). The libraries inside keep their own
+licences: see [THIRD-PARTY-LICENCES.txt](THIRD-PARTY-LICENCES.txt).
+
+All product and company names (macOS, Windows, Logic Pro, VST and others) are trademarks of their owners. They are named
+only to say what the software works with; NY isn't affiliated with those companies or endorsed by them.
